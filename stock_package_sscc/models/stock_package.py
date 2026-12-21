@@ -5,8 +5,8 @@
 from odoo import fields, models
 
 
-class StockPackage(models.Model):
-    _inherit = "stock.package"
+class StockQuantPackage(models.Model):
+    _inherit = "stock.quant.package"
 
     sscc = fields.Char(
         string="SSCC",
